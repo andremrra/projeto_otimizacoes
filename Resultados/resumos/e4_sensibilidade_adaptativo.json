@@ -1,0 +1,5165 @@
+{
+ "experimento": "e4_sensibilidade_adaptativo",
+ "parametros": {
+  "n": [
+   100,
+   500
+  ],
+  "k": [
+   4
+  ],
+  "fator": [
+   1.2,
+   1.5,
+   2.0
+  ],
+  "chi_max": [
+   1.5,
+   2.0,
+   2.5,
+   3.0,
+   4.0
+  ],
+  "paciencia_relativa": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "max_geracoes": 1000000,
+  "repeticoes": 30
+ },
+ "ranking_parametros": [
+  {
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.044520190602066,
+   "media_geracoes_por_n": {
+    "100": 4174.8,
+    "500": 17440.766666666666
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.0682056851620447,
+   "media_geracoes_por_n": {
+    "100": 4277.333333333333,
+    "500": 17800.466666666667
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.081732135436933,
+   "media_geracoes_por_n": {
+    "100": 3836.3333333333335,
+    "500": 20278.666666666668
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.1067535993214968,
+   "media_geracoes_por_n": {
+    "100": 3903.266666666667,
+    "500": 20846.933333333334
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.1099379600671204,
+   "media_geracoes_por_n": {
+    "100": 4614.7,
+    "500": 17721.266666666666
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.1330226308858746,
+   "media_geracoes_por_n": {
+    "100": 3833.4666666666667,
+    "500": 22080.8
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.151580569100424,
+   "media_geracoes_por_n": {
+    "100": 4454.266666666666,
+    "500": 19903.733333333334
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.1565695977538786,
+   "media_geracoes_por_n": {
+    "100": 4115.1,
+    "500": 21620.833333333332
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.1656750888482574,
+   "media_geracoes_por_n": {
+    "100": 4428.5,
+    "500": 20512.6
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.171290639275869,
+   "media_geracoes_por_n": {
+    "100": 4125.7,
+    "500": 22086.1
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.1757934706076645,
+   "media_geracoes_por_n": {
+    "100": 4191.866666666667,
+    "500": 21942.133333333335
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.1831255706243176,
+   "media_geracoes_por_n": {
+    "100": 4870.633333333333,
+    "500": 19109.766666666666
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.1893235720459812,
+   "media_geracoes_por_n": {
+    "100": 4703.233333333334,
+    "500": 20087.566666666666
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.1900186226364173,
+   "media_geracoes_por_n": {
+    "100": 4734.366666666667,
+    "500": 19970.166666666668
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.1914341857715514,
+   "media_geracoes_por_n": {
+    "100": 4585.066666666667,
+    "500": 20698.8
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.195111135678619,
+   "media_geracoes_por_n": {
+    "100": 4056.733333333333,
+    "500": 23230.766666666666
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.2149919201901553,
+   "media_geracoes_por_n": {
+    "100": 4394.5,
+    "500": 22387.533333333333
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.2174970364816984,
+   "media_geracoes_por_n": {
+    "100": 5236.766666666666,
+    "500": 18642.933333333334
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.219240986361266,
+   "media_geracoes_por_n": {
+    "100": 4130.033333333334,
+    "500": 23738.966666666667
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.3040782207274737,
+   "media_geracoes_por_n": {
+    "100": 6022.633333333333,
+    "500": 18087.633333333335
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.3192471888428727,
+   "media_geracoes_por_n": {
+    "100": 5186.733333333334,
+    "500": 22419.766666666666
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.3358788746454402,
+   "media_geracoes_por_n": {
+    "100": 5991.5,
+    "500": 19338.533333333333
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.3762327262577472,
+   "media_geracoes_por_n": {
+    "100": 5709.366666666667,
+    "500": 22029.733333333334
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.3908678478651533,
+   "media_geracoes_por_n": {
+    "100": 5860.8,
+    "500": 21851.266666666666
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.4765428556610907,
+   "media_geracoes_por_n": {
+    "100": 6482.533333333334,
+    "500": 22011.1
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.481264158537651,
+   "media_geracoes_por_n": {
+    "100": 6928.766666666666,
+    "500": 20145.6
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.497415750305743,
+   "media_geracoes_por_n": {
+    "100": 6151.166666666667,
+    "500": 24246.766666666666
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.5276481745019814,
+   "media_geracoes_por_n": {
+    "100": 7058.7,
+    "500": 21172.4
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.5878390691393605,
+   "media_geracoes_por_n": {
+    "100": 7120.533333333334,
+    "500": 22990.633333333335
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.591012773713727,
+   "media_geracoes_por_n": {
+    "100": 6818.566666666667,
+    "500": 24475.166666666668
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.676555119488961,
+   "media_geracoes_por_n": {
+    "100": 7908.766666666666,
+    "500": 22499.033333333333
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.6870124550622465,
+   "media_geracoes_por_n": {
+    "100": 8181.266666666666,
+    "500": 21624.033333333333
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 1.7409536753674562,
+   "media_geracoes_por_n": {
+    "100": 7683.066666666667,
+    "500": 25772.2
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.8131266263605568,
+   "media_geracoes_por_n": {
+    "100": 8769,
+    "500": 23349.133333333335
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 1.840854694210729,
+   "media_geracoes_por_n": {
+    "100": 9614.933333333332,
+    "500": 20467.666666666668
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 1.8944120301555247,
+   "media_geracoes_por_n": {
+    "100": 9151.866666666667,
+    "500": 24442.6
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 2.5071481415017542,
+   "media_geracoes_por_n": {
+    "100": 12243,
+    "500": 31752.333333333332
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 2.628125990009589,
+   "media_geracoes_por_n": {
+    "100": 12625.866666666667,
+    "500": 34230.333333333336
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 2.926569077778536,
+   "media_geracoes_por_n": {
+    "100": 14612.533333333333,
+    "500": 35601.933333333334
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 3.011764606802014,
+   "media_geracoes_por_n": {
+    "100": 15751.5,
+    "500": 33391.833333333336
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 3.113849543780038,
+   "media_geracoes_por_n": {
+    "100": 16648.466666666667,
+    "500": 32871.86666666667
+   }
+  },
+  {
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 3.1294317714357396,
+   "media_geracoes_por_n": {
+    "100": 15824.966666666667,
+    "500": 37162
+   }
+  },
+  {
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "desempenho_relativo_medio": 3.5239464411539028,
+   "media_geracoes_por_n": {
+    "100": 19679.8,
+    "500": 33385.3
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "desempenho_relativo_medio": 3.618661774619853,
+   "media_geracoes_por_n": {
+    "100": 19834,
+    "500": 35987.566666666666
+   }
+  },
+  {
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "desempenho_relativo_medio": 3.711725523614471,
+   "media_geracoes_por_n": {
+    "100": 21187.766666666666,
+    "500": 33074.666666666664
+   }
+  }
+ ],
+ "configuracoes": [
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4394.5,
+    "desvio_padrao": 2867.6406227732427,
+    "mediana": 3642.0,
+    "q1": 2337.25,
+    "q3": 5791.5,
+    "minimo": 1438,
+    "maximo": 12321
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4445.5,
+    "desvio_padrao": 2867.6406227732427,
+    "mediana": 3693.0,
+    "q1": 2388.25,
+    "q3": 5842.5,
+    "minimo": 1489,
+    "maximo": 12372
+   },
+   "ert_geracoes": 4394.5,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 947.3666666666667,
+    "desvio_padrao": 124.48167939800268,
+    "mediana": 959.5,
+    "q1": 856.5,
+    "q3": 1042.5,
+    "minimo": 646,
+    "maximo": 1207
+   },
+   "desempenho_relativo": 1.146351431254565
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4130.033333333334,
+    "desvio_padrao": 3049.5097682146848,
+    "mediana": 3178.0,
+    "q1": 1997.25,
+    "q3": 5073.25,
+    "minimo": 1250,
+    "maximo": 13428
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4181.033333333334,
+    "desvio_padrao": 3049.5097682146848,
+    "mediana": 3229.0,
+    "q1": 2048.25,
+    "q3": 5124.25,
+    "minimo": 1301,
+    "maximo": 13479
+   },
+   "ert_geracoes": 4130.033333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 940.7666666666667,
+    "desvio_padrao": 116.37296857987234,
+    "mediana": 931.5,
+    "q1": 869.25,
+    "q3": 999.75,
+    "minimo": 724,
+    "maximo": 1219
+   },
+   "desempenho_relativo": 1.0773625265208169
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 3833.4666666666667,
+    "desvio_padrao": 2069.039586183745,
+    "mediana": 3298.0,
+    "q1": 1908.0,
+    "q3": 5268.75,
+    "minimo": 1485,
+    "maximo": 8522
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 3884.4666666666667,
+    "desvio_padrao": 2069.039586183745,
+    "mediana": 3349.0,
+    "q1": 1959.0,
+    "q3": 5319.75,
+    "minimo": 1536,
+    "maximo": 8573
+   },
+   "ert_geracoes": 3833.4666666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 943.7666666666667,
+    "desvio_padrao": 90.98794286676909,
+    "mediana": 938.0,
+    "q1": 880.5,
+    "q3": 1004.75,
+    "minimo": 777,
+    "maximo": 1161
+   },
+   "desempenho_relativo": 1.0
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 5236.766666666666,
+    "desvio_padrao": 3457.0780135764976,
+    "mediana": 4397.5,
+    "q1": 2031.0,
+    "q3": 8051.5,
+    "minimo": 1123,
+    "maximo": 11803
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 5287.766666666666,
+    "desvio_padrao": 3457.0780135764976,
+    "mediana": 4448.5,
+    "q1": 2082.0,
+    "q3": 8102.5,
+    "minimo": 1174,
+    "maximo": 11854
+   },
+   "ert_geracoes": 5236.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 959.4,
+    "desvio_padrao": 109.87786322815987,
+    "mediana": 940.5,
+    "q1": 870.25,
+    "q3": 1005.25,
+    "minimo": 798,
+    "maximo": 1216
+   },
+   "desempenho_relativo": 1.3660655281555423
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4585.066666666667,
+    "desvio_padrao": 2246.407890209479,
+    "mediana": 3781.0,
+    "q1": 2686.5,
+    "q3": 7022.5,
+    "minimo": 1110,
+    "maximo": 8320
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4636.066666666667,
+    "desvio_padrao": 2246.407890209479,
+    "mediana": 3832.0,
+    "q1": 2737.5,
+    "q3": 7073.5,
+    "minimo": 1161,
+    "maximo": 8371
+   },
+   "ert_geracoes": 4585.066666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 961.9,
+    "desvio_padrao": 89.52994105229594,
+    "mediana": 962.0,
+    "q1": 903.75,
+    "q3": 995.75,
+    "minimo": 770,
+    "maximo": 1135
+   },
+   "desempenho_relativo": 1.1960627456436297
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4174.8,
+    "desvio_padrao": 2415.527434372646,
+    "mediana": 3543.5,
+    "q1": 2381.75,
+    "q3": 5333.75,
+    "minimo": 1290,
+    "maximo": 11406
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4225.8,
+    "desvio_padrao": 2415.527434372646,
+    "mediana": 3594.5,
+    "q1": 2432.75,
+    "q3": 5384.75,
+    "minimo": 1341,
+    "maximo": 11457
+   },
+   "ert_geracoes": 4174.8,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 931.1333333333333,
+    "desvio_padrao": 98.53398970120301,
+    "mediana": 918.5,
+    "q1": 873.25,
+    "q3": 977.0,
+    "minimo": 715,
+    "maximo": 1119
+   },
+   "desempenho_relativo": 1.089040381204132
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 7058.7,
+    "desvio_padrao": 5536.158839845548,
+    "mediana": 5415.0,
+    "q1": 2575.5,
+    "q3": 11096.75,
+    "minimo": 1592,
+    "maximo": 24535
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 7109.7,
+    "desvio_padrao": 5536.158839845548,
+    "mediana": 5466.0,
+    "q1": 2626.5,
+    "q3": 11147.75,
+    "minimo": 1643,
+    "maximo": 24586
+   },
+   "ert_geracoes": 7058.7,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 933.0333333333333,
+    "desvio_padrao": 103.15220870596781,
+    "mediana": 953.0,
+    "q1": 869.75,
+    "q3": 976.25,
+    "minimo": 734,
+    "maximo": 1223
+   },
+   "desempenho_relativo": 1.841335953532051
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 6482.533333333334,
+    "desvio_padrao": 4831.342326027454,
+    "mediana": 4490.0,
+    "q1": 3674.25,
+    "q3": 9146.5,
+    "minimo": 1065,
+    "maximo": 24327
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 6533.533333333334,
+    "desvio_padrao": 4831.342326027454,
+    "mediana": 4541.0,
+    "q1": 3725.25,
+    "q3": 9197.5,
+    "minimo": 1116,
+    "maximo": 24378
+   },
+   "ert_geracoes": 6482.533333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 977.8666666666667,
+    "desvio_padrao": 82.80002221111368,
+    "mediana": 982.0,
+    "q1": 912.0,
+    "q3": 1030.25,
+    "minimo": 843,
+    "maximo": 1200
+   },
+   "desempenho_relativo": 1.6910368335014436
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 5709.366666666667,
+    "desvio_padrao": 3704.462578951308,
+    "mediana": 4606.0,
+    "q1": 3389.5,
+    "q3": 8100.75,
+    "minimo": 1257,
+    "maximo": 15923
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 5760.366666666667,
+    "desvio_padrao": 3704.462578951308,
+    "mediana": 4657.0,
+    "q1": 3440.5,
+    "q3": 8151.75,
+    "minimo": 1308,
+    "maximo": 15974
+   },
+   "ert_geracoes": 5709.366666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 943.6333333333333,
+    "desvio_padrao": 96.33113985491465,
+    "mediana": 943.0,
+    "q1": 878.25,
+    "q3": 994.0,
+    "minimo": 744,
+    "maximo": 1177
+   },
+   "desempenho_relativo": 1.4893481965844666
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 8769,
+    "desvio_padrao": 5360.604269849719,
+    "mediana": 7226.5,
+    "q1": 4469.0,
+    "q3": 11987.25,
+    "minimo": 2845,
+    "maximo": 25543
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 8820,
+    "desvio_padrao": 5360.604269849719,
+    "mediana": 7277.5,
+    "q1": 4520.0,
+    "q3": 12038.25,
+    "minimo": 2896,
+    "maximo": 25594
+   },
+   "ert_geracoes": 8769.0,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 962.7666666666667,
+    "desvio_padrao": 108.98107502059098,
+    "mediana": 938.5,
+    "q1": 873.0,
+    "q3": 1039.75,
+    "minimo": 758,
+    "maximo": 1199
+   },
+   "desempenho_relativo": 2.2874856526729506
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 6151.166666666667,
+    "desvio_padrao": 3676.9316582634806,
+    "mediana": 6091.0,
+    "q1": 3313.25,
+    "q3": 8127.75,
+    "minimo": 1289,
+    "maximo": 16375
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 6202.166666666667,
+    "desvio_padrao": 3676.9316582634806,
+    "mediana": 6142.0,
+    "q1": 3364.25,
+    "q3": 8178.75,
+    "minimo": 1340,
+    "maximo": 16426
+   },
+   "ert_geracoes": 6151.166666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 936.3,
+    "desvio_padrao": 78.95312882795804,
+    "mediana": 922.5,
+    "q1": 883.0,
+    "q3": 990.25,
+    "minimo": 800,
+    "maximo": 1138
+   },
+   "desempenho_relativo": 1.6045963618656742
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 6818.566666666667,
+    "desvio_padrao": 6710.428927568939,
+    "mediana": 5474.5,
+    "q1": 2128.25,
+    "q3": 9683.25,
+    "minimo": 1407,
+    "maximo": 35148
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 6869.566666666667,
+    "desvio_padrao": 6710.428927568939,
+    "mediana": 5525.5,
+    "q1": 2179.25,
+    "q3": 9734.25,
+    "minimo": 1458,
+    "maximo": 35199
+   },
+   "ert_geracoes": 6818.566666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 937.2666666666667,
+    "desvio_padrao": 83.33312183881208,
+    "mediana": 950.0,
+    "q1": 883.75,
+    "q3": 994.0,
+    "minimo": 778,
+    "maximo": 1138
+   },
+   "desempenho_relativo": 1.7786946540989879
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 12625.866666666667,
+    "desvio_padrao": 10707.911138365243,
+    "mediana": 9762.0,
+    "q1": 3802.25,
+    "q3": 17105.25,
+    "minimo": 1323,
+    "maximo": 45133
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 12676.866666666667,
+    "desvio_padrao": 10707.911138365243,
+    "mediana": 9813.0,
+    "q1": 3853.25,
+    "q3": 17156.25,
+    "minimo": 1374,
+    "maximo": 45184
+   },
+   "ert_geracoes": 12625.866666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 976.4333333333333,
+    "desvio_padrao": 89.6928411141404,
+    "mediana": 980.5,
+    "q1": 901.0,
+    "q3": 1038.25,
+    "minimo": 813,
+    "maximo": 1197
+   },
+   "desempenho_relativo": 3.2935897881812806
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 14612.533333333333,
+    "desvio_padrao": 10185.07472162367,
+    "mediana": 12826.0,
+    "q1": 7013.25,
+    "q3": 20927.25,
+    "minimo": 1060,
+    "maximo": 39831
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 14663.533333333333,
+    "desvio_padrao": 10185.07472162367,
+    "mediana": 12877.0,
+    "q1": 7064.25,
+    "q3": 20978.25,
+    "minimo": 1111,
+    "maximo": 39882
+   },
+   "ert_geracoes": 14612.533333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 923.5666666666667,
+    "desvio_padrao": 85.96738889848282,
+    "mediana": 929.0,
+    "q1": 860.5,
+    "q3": 980.25,
+    "minimo": 759,
+    "maximo": 1082
+   },
+   "desempenho_relativo": 3.8118326319084552
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 15824.966666666667,
+    "desvio_padrao": 13849.156001878519,
+    "mediana": 13332.5,
+    "q1": 6596.75,
+    "q3": 22943.0,
+    "minimo": 1274,
+    "maximo": 68135
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 15875.966666666667,
+    "desvio_padrao": 13849.156001878519,
+    "mediana": 13383.5,
+    "q1": 6647.75,
+    "q3": 22994.0,
+    "minimo": 1325,
+    "maximo": 68186
+   },
+   "ert_geracoes": 15824.966666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 955,
+    "desvio_padrao": 78.62569554541314,
+    "mediana": 950.0,
+    "q1": 913.5,
+    "q3": 991.25,
+    "minimo": 765,
+    "maximo": 1134
+   },
+   "desempenho_relativo": 4.12810858752739
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4115.1,
+    "desvio_padrao": 2344.131018316699,
+    "mediana": 3680.0,
+    "q1": 2320.5,
+    "q3": 5038.25,
+    "minimo": 1414,
+    "maximo": 12561
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4166.1,
+    "desvio_padrao": 2344.131018316699,
+    "mediana": 3731.0,
+    "q1": 2371.5,
+    "q3": 5089.25,
+    "minimo": 1465,
+    "maximo": 12612
+   },
+   "ert_geracoes": 4115.1,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 984.3,
+    "desvio_padrao": 89.46706194133007,
+    "mediana": 974.5,
+    "q1": 911.0,
+    "q3": 1039.75,
+    "minimo": 835,
+    "maximo": 1180
+   },
+   "desempenho_relativo": 1.073467009843136
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4056.733333333333,
+    "desvio_padrao": 2116.208938470955,
+    "mediana": 3500.0,
+    "q1": 2764.0,
+    "q3": 5423.75,
+    "minimo": 1550,
+    "maximo": 9077
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4107.733333333334,
+    "desvio_padrao": 2116.208938470955,
+    "mediana": 3551.0,
+    "q1": 2815.0,
+    "q3": 5474.75,
+    "minimo": 1601,
+    "maximo": 9128
+   },
+   "ert_geracoes": 4056.733333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 971.3666666666667,
+    "desvio_padrao": 98.53460212581139,
+    "mediana": 981.5,
+    "q1": 897.5,
+    "q3": 1032.0,
+    "minimo": 797,
+    "maximo": 1170
+   },
+   "desempenho_relativo": 1.0582414524712183
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4125.7,
+    "desvio_padrao": 2913.0732338060507,
+    "mediana": 3543.0,
+    "q1": 1707.5,
+    "q3": 4896.0,
+    "minimo": 898,
+    "maximo": 12525
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4176.7,
+    "desvio_padrao": 2913.0732338060507,
+    "mediana": 3594.0,
+    "q1": 1758.5,
+    "q3": 4947.0,
+    "minimo": 949,
+    "maximo": 12576
+   },
+   "ert_geracoes": 4125.7,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 914.4333333333333,
+    "desvio_padrao": 77.69777138477602,
+    "mediana": 938.0,
+    "q1": 896.75,
+    "q3": 956.75,
+    "minimo": 694,
+    "maximo": 1044
+   },
+   "desempenho_relativo": 1.076232131056311
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4428.5,
+    "desvio_padrao": 2770.906272136522,
+    "mediana": 3699.0,
+    "q1": 2295.0,
+    "q3": 5750.25,
+    "minimo": 1454,
+    "maximo": 11632
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4479.5,
+    "desvio_padrao": 2770.906272136522,
+    "mediana": 3750.0,
+    "q1": 2346.0,
+    "q3": 5801.25,
+    "minimo": 1505,
+    "maximo": 11683
+   },
+   "ert_geracoes": 4428.5,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 1027.6,
+    "desvio_padrao": 106.02459051136886,
+    "mediana": 1043.5,
+    "q1": 936.0,
+    "q3": 1117.25,
+    "minimo": 855,
+    "maximo": 1245
+   },
+   "desempenho_relativo": 1.1552206879760705
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4191.866666666667,
+    "desvio_padrao": 2104.1952304422925,
+    "mediana": 3383.5,
+    "q1": 2396.25,
+    "q3": 6108.5,
+    "minimo": 1422,
+    "maximo": 8887
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4242.866666666667,
+    "desvio_padrao": 2104.1952304422925,
+    "mediana": 3434.5,
+    "q1": 2447.25,
+    "q3": 6159.5,
+    "minimo": 1473,
+    "maximo": 8938
+   },
+   "ert_geracoes": 4191.866666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 935.4333333333333,
+    "desvio_padrao": 118.8495668491471,
+    "mediana": 913.0,
+    "q1": 840.75,
+    "q3": 1015.25,
+    "minimo": 759,
+    "maximo": 1278
+   },
+   "desempenho_relativo": 1.0934924002643387
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4454.266666666666,
+    "desvio_padrao": 2267.886315543591,
+    "mediana": 4122.5,
+    "q1": 2587.25,
+    "q3": 5842.25,
+    "minimo": 1258,
+    "maximo": 10427
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4505.266666666666,
+    "desvio_padrao": 2267.886315543591,
+    "mediana": 4173.5,
+    "q1": 2638.25,
+    "q3": 5893.25,
+    "minimo": 1309,
+    "maximo": 10478
+   },
+   "ert_geracoes": 4454.266666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 945.1,
+    "desvio_padrao": 102.91789496218952,
+    "mediana": 951.5,
+    "q1": 873.75,
+    "q3": 1004.5,
+    "minimo": 731,
+    "maximo": 1190
+   },
+   "desempenho_relativo": 1.1619421933150151
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 6022.633333333333,
+    "desvio_padrao": 4495.794214545438,
+    "mediana": 4436.0,
+    "q1": 2959.5,
+    "q3": 7911.0,
+    "minimo": 1834,
+    "maximo": 19025
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 6073.633333333333,
+    "desvio_padrao": 4495.794214545438,
+    "mediana": 4487.0,
+    "q1": 3010.5,
+    "q3": 7962.0,
+    "minimo": 1885,
+    "maximo": 19076
+   },
+   "ert_geracoes": 6022.633333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 985.1666666666666,
+    "desvio_padrao": 128.39408175568317,
+    "mediana": 961.5,
+    "q1": 915.25,
+    "q3": 1071.75,
+    "minimo": 765,
+    "maximo": 1362
+   },
+   "desempenho_relativo": 1.5710670933184931
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4703.233333333334,
+    "desvio_padrao": 2632.969081675186,
+    "mediana": 4015.5,
+    "q1": 2723.0,
+    "q3": 6310.75,
+    "minimo": 1173,
+    "maximo": 11731
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4754.233333333334,
+    "desvio_padrao": 2632.969081675186,
+    "mediana": 4066.5,
+    "q1": 2774.0,
+    "q3": 6361.75,
+    "minimo": 1224,
+    "maximo": 11782
+   },
+   "ert_geracoes": 4703.233333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 935.5666666666667,
+    "desvio_padrao": 105.92342169873392,
+    "mediana": 953.0,
+    "q1": 871.75,
+    "q3": 1005.75,
+    "minimo": 723,
+    "maximo": 1137
+   },
+   "desempenho_relativo": 1.2268877604257244
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 5860.8,
+    "desvio_padrao": 3195.3578548716036,
+    "mediana": 5368.0,
+    "q1": 3875.75,
+    "q3": 7691.0,
+    "minimo": 1469,
+    "maximo": 15951
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 5911.8,
+    "desvio_padrao": 3195.3578548716036,
+    "mediana": 5419.0,
+    "q1": 3926.75,
+    "q3": 7742.0,
+    "minimo": 1520,
+    "maximo": 16002
+   },
+   "ert_geracoes": 5860.8,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 930.6333333333333,
+    "desvio_padrao": 87.64563577990845,
+    "mediana": 925.0,
+    "q1": 887.75,
+    "q3": 978.25,
+    "minimo": 761,
+    "maximo": 1152
+   },
+   "desempenho_relativo": 1.5288511703940733
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 9614.933333333332,
+    "desvio_padrao": 7883.93926975566,
+    "mediana": 6121.5,
+    "q1": 3541.25,
+    "q3": 15138.0,
+    "minimo": 1452,
+    "maximo": 32754
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 9665.933333333332,
+    "desvio_padrao": 7883.93926975566,
+    "mediana": 6172.5,
+    "q1": 3592.25,
+    "q3": 15189.0,
+    "minimo": 1503,
+    "maximo": 32805
+   },
+   "ert_geracoes": 9614.933333333332,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 986.6333333333333,
+    "desvio_padrao": 102.52349884827358,
+    "mediana": 978.0,
+    "q1": 911.5,
+    "q3": 1061.25,
+    "minimo": 833,
+    "maximo": 1253
+   },
+   "desempenho_relativo": 2.508156238043894
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 9151.866666666667,
+    "desvio_padrao": 6305.996400434974,
+    "mediana": 7424.0,
+    "q1": 4864.0,
+    "q3": 13274.75,
+    "minimo": 1359,
+    "maximo": 27652
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 9202.866666666667,
+    "desvio_padrao": 6305.996400434974,
+    "mediana": 7475.0,
+    "q1": 4915.0,
+    "q3": 13325.75,
+    "minimo": 1410,
+    "maximo": 27703
+   },
+   "ert_geracoes": 9151.866666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 943.9,
+    "desvio_padrao": 99.22157371083756,
+    "mediana": 932.5,
+    "q1": 861.75,
+    "q3": 995.0,
+    "minimo": 801,
+    "maximo": 1209
+   },
+   "desempenho_relativo": 2.387360439636882
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 7683.066666666667,
+    "desvio_padrao": 6431.389751316066,
+    "mediana": 6103.5,
+    "q1": 3273.75,
+    "q3": 10733.25,
+    "minimo": 984,
+    "maximo": 33720
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 7734.066666666667,
+    "desvio_padrao": 6431.389751316066,
+    "mediana": 6154.5,
+    "q1": 3324.75,
+    "q3": 10784.25,
+    "minimo": 1035,
+    "maximo": 33771
+   },
+   "ert_geracoes": 7683.066666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 943.5333333333333,
+    "desvio_padrao": 85.56817541398297,
+    "mediana": 953.5,
+    "q1": 890.5,
+    "q3": 1005.0,
+    "minimo": 791,
+    "maximo": 1094
+   },
+   "desempenho_relativo": 2.0042085492678514
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 21187.766666666666,
+    "desvio_padrao": 19779.478019826045,
+    "mediana": 13518.0,
+    "q1": 7489.5,
+    "q3": 27174.0,
+    "minimo": 2523,
+    "maximo": 82237
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 21238.766666666666,
+    "desvio_padrao": 19779.478019826045,
+    "mediana": 13569.0,
+    "q1": 7540.5,
+    "q3": 27225.0,
+    "minimo": 2574,
+    "maximo": 82288
+   },
+   "ert_geracoes": 21187.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 1010.8666666666667,
+    "desvio_padrao": 130.1083721585476,
+    "mediana": 1014.5,
+    "q1": 915.5,
+    "q3": 1095.75,
+    "minimo": 810,
+    "maximo": 1356
+   },
+   "desempenho_relativo": 5.527051233000591
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 15751.5,
+    "desvio_padrao": 11384.333532656123,
+    "mediana": 12892.0,
+    "q1": 5874.5,
+    "q3": 22727.75,
+    "minimo": 1952,
+    "maximo": 51164
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 15802.5,
+    "desvio_padrao": 11384.333532656123,
+    "mediana": 12943.0,
+    "q1": 5925.5,
+    "q3": 22778.75,
+    "minimo": 2003,
+    "maximo": 51215
+   },
+   "ert_geracoes": 15751.5,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 975.1333333333333,
+    "desvio_padrao": 137.14697209206986,
+    "mediana": 936.5,
+    "q1": 868.25,
+    "q3": 1051.5,
+    "minimo": 764,
+    "maximo": 1367
+   },
+   "desempenho_relativo": 4.108944036729158
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 19834,
+    "desvio_padrao": 15816.798485939802,
+    "mediana": 18235.5,
+    "q1": 5641.75,
+    "q3": 29905.25,
+    "minimo": 1702,
+    "maximo": 64951
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 19885,
+    "desvio_padrao": 15816.798485939802,
+    "mediana": 18286.5,
+    "q1": 5692.75,
+    "q3": 29956.25,
+    "minimo": 1753,
+    "maximo": 65002
+   },
+   "ert_geracoes": 19834.0,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 956.6333333333333,
+    "desvio_padrao": 91.80695012881118,
+    "mediana": 941.5,
+    "q1": 894.5,
+    "q3": 1047.75,
+    "minimo": 769,
+    "maximo": 1154
+   },
+   "desempenho_relativo": 5.17390699453932
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 3903.266666666667,
+    "desvio_padrao": 2275.3024495177797,
+    "mediana": 3628.0,
+    "q1": 1859.75,
+    "q3": 5197.75,
+    "minimo": 1398,
+    "maximo": 11340
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 3954.266666666667,
+    "desvio_padrao": 2275.3024495177797,
+    "mediana": 3679.0,
+    "q1": 1910.75,
+    "q3": 5248.75,
+    "minimo": 1449,
+    "maximo": 11391
+   },
+   "ert_geracoes": 3903.266666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 974.1,
+    "desvio_padrao": 94.34140130398742,
+    "mediana": 969.5,
+    "q1": 899.75,
+    "q3": 1019.5,
+    "minimo": 796,
+    "maximo": 1172
+   },
+   "desempenho_relativo": 1.018208062328267
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 3836.3333333333335,
+    "desvio_padrao": 1897.4780600854776,
+    "mediana": 3117.0,
+    "q1": 2546.0,
+    "q3": 4482.75,
+    "minimo": 1289,
+    "maximo": 9093
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 3887.3333333333335,
+    "desvio_padrao": 1897.4780600854776,
+    "mediana": 3168.0,
+    "q1": 2597.0,
+    "q3": 4533.75,
+    "minimo": 1340,
+    "maximo": 9144
+   },
+   "ert_geracoes": 3836.3333333333335,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 965.6,
+    "desvio_padrao": 108.39569911305013,
+    "mediana": 971.5,
+    "q1": 879.25,
+    "q3": 1024.25,
+    "minimo": 751,
+    "maximo": 1226
+   },
+   "desempenho_relativo": 1.000747800076519
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 5186.733333333334,
+    "desvio_padrao": 3025.1021063797148,
+    "mediana": 5110.0,
+    "q1": 2826.25,
+    "q3": 6510.0,
+    "minimo": 1410,
+    "maximo": 17193
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 5237.733333333334,
+    "desvio_padrao": 3025.1021063797148,
+    "mediana": 5161.0,
+    "q1": 2877.25,
+    "q3": 6561.0,
+    "minimo": 1461,
+    "maximo": 17244
+   },
+   "ert_geracoes": 5186.733333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 960.4,
+    "desvio_padrao": 84.80061808493029,
+    "mediana": 968.0,
+    "q1": 871.25,
+    "q3": 1023.5,
+    "minimo": 825,
+    "maximo": 1108
+   },
+   "desempenho_relativo": 1.3530138082153664
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4277.333333333333,
+    "desvio_padrao": 2512.4826207439187,
+    "mediana": 4328.0,
+    "q1": 1884.0,
+    "q3": 5858.75,
+    "minimo": 1429,
+    "maximo": 9268
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4328.333333333333,
+    "desvio_padrao": 2512.4826207439187,
+    "mediana": 4379.0,
+    "q1": 1935.0,
+    "q3": 5909.75,
+    "minimo": 1480,
+    "maximo": 9319
+   },
+   "ert_geracoes": 4277.333333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 981.3333333333334,
+    "desvio_padrao": 95.67593771409436,
+    "mediana": 974.5,
+    "q1": 916.75,
+    "q3": 1060.5,
+    "minimo": 782,
+    "maximo": 1168
+   },
+   "desempenho_relativo": 1.1157872769642794
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4734.366666666667,
+    "desvio_padrao": 2791.276663579531,
+    "mediana": 4471.0,
+    "q1": 2668.5,
+    "q3": 5763.5,
+    "minimo": 1359,
+    "maximo": 12736
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4785.366666666667,
+    "desvio_padrao": 2791.276663579531,
+    "mediana": 4522.0,
+    "q1": 2719.5,
+    "q3": 5814.5,
+    "minimo": 1410,
+    "maximo": 12787
+   },
+   "ert_geracoes": 4734.366666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 949.7,
+    "desvio_padrao": 95.02346352711868,
+    "mediana": 934.0,
+    "q1": 870.75,
+    "q3": 1026.5,
+    "minimo": 781,
+    "maximo": 1157
+   },
+   "desempenho_relativo": 1.2350092170707105
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4614.7,
+    "desvio_padrao": 2451.8437418568824,
+    "mediana": 3916.5,
+    "q1": 2571.5,
+    "q3": 6167.25,
+    "minimo": 1407,
+    "maximo": 9606
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4665.7,
+    "desvio_padrao": 2451.8437418568824,
+    "mediana": 3967.5,
+    "q1": 2622.5,
+    "q3": 6218.25,
+    "minimo": 1458,
+    "maximo": 9657
+   },
+   "ert_geracoes": 4614.7,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 955.5,
+    "desvio_padrao": 84.19343491483538,
+    "mediana": 942.0,
+    "q1": 880.25,
+    "q3": 1011.75,
+    "minimo": 823,
+    "maximo": 1177
+   },
+   "desempenho_relativo": 1.2037929115509025
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 4870.633333333333,
+    "desvio_padrao": 3124.1121274783773,
+    "mediana": 3586.0,
+    "q1": 2651.25,
+    "q3": 7115.25,
+    "minimo": 1425,
+    "maximo": 15443
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 4921.633333333333,
+    "desvio_padrao": 3124.1121274783773,
+    "mediana": 3637.0,
+    "q1": 2702.25,
+    "q3": 7166.25,
+    "minimo": 1476,
+    "maximo": 15494
+   },
+   "ert_geracoes": 4870.633333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 1125.5666666666666,
+    "desvio_padrao": 115.46866520263478,
+    "mediana": 1127.5,
+    "q1": 1026.5,
+    "q3": 1224.0,
+    "minimo": 919,
+    "maximo": 1369
+   },
+   "desempenho_relativo": 1.2705558067545477
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 5991.5,
+    "desvio_padrao": 4262.469494278543,
+    "mediana": 4312.0,
+    "q1": 3087.0,
+    "q3": 7877.75,
+    "minimo": 1317,
+    "maximo": 20566
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 6042.5,
+    "desvio_padrao": 4262.469494278543,
+    "mediana": 4363.0,
+    "q1": 3138.0,
+    "q3": 7928.75,
+    "minimo": 1368,
+    "maximo": 20617
+   },
+   "ert_geracoes": 5991.5,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 964.4333333333333,
+    "desvio_padrao": 129.30068760873607,
+    "mediana": 943.5,
+    "q1": 853.5,
+    "q3": 1044.75,
+    "minimo": 744,
+    "maximo": 1212
+   },
+   "desempenho_relativo": 1.562945636673507
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 6928.766666666666,
+    "desvio_padrao": 6209.5891456255995,
+    "mediana": 4998.5,
+    "q1": 3162.0,
+    "q3": 8817.25,
+    "minimo": 1765,
+    "maximo": 28446
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 6979.766666666666,
+    "desvio_padrao": 6209.5891456255995,
+    "mediana": 5049.5,
+    "q1": 3213.0,
+    "q3": 8868.25,
+    "minimo": 1816,
+    "maximo": 28497
+   },
+   "ert_geracoes": 6928.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 949.8333333333334,
+    "desvio_padrao": 90.50893776910628,
+    "mediana": 965.0,
+    "q1": 886.5,
+    "q3": 1012.5,
+    "minimo": 791,
+    "maximo": 1143
+   },
+   "desempenho_relativo": 1.8074414802963374
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 7908.766666666666,
+    "desvio_padrao": 5088.432240662746,
+    "mediana": 6836.0,
+    "q1": 3561.5,
+    "q3": 10719.0,
+    "minimo": 1632,
+    "maximo": 18263
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 7959.766666666666,
+    "desvio_padrao": 5088.432240662746,
+    "mediana": 6887.0,
+    "q1": 3612.5,
+    "q3": 10770.0,
+    "minimo": 1683,
+    "maximo": 18314
+   },
+   "ert_geracoes": 7908.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 1063.6,
+    "desvio_padrao": 170.91651521258498,
+    "mediana": 1051.5,
+    "q1": 960.25,
+    "q3": 1175.0,
+    "minimo": 727,
+    "maximo": 1529
+   },
+   "desempenho_relativo": 2.0630847622691384
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 7120.533333333334,
+    "desvio_padrao": 5306.9308146295225,
+    "mediana": 6444.5,
+    "q1": 3252.0,
+    "q3": 9143.5,
+    "minimo": 1149,
+    "maximo": 23184
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 7171.533333333334,
+    "desvio_padrao": 5306.9308146295225,
+    "mediana": 6495.5,
+    "q1": 3303.0,
+    "q3": 9194.5,
+    "minimo": 1200,
+    "maximo": 23235
+   },
+   "ert_geracoes": 7120.533333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 978.7666666666667,
+    "desvio_padrao": 113.16045469044,
+    "mediana": 969.0,
+    "q1": 905.75,
+    "q3": 1059.0,
+    "minimo": 769,
+    "maximo": 1201
+   },
+   "desempenho_relativo": 1.857465827275573
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 8181.266666666666,
+    "desvio_padrao": 5570.769685775389,
+    "mediana": 7206.5,
+    "q1": 2792.5,
+    "q3": 12740.0,
+    "minimo": 1431,
+    "maximo": 21257
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 8232.266666666666,
+    "desvio_padrao": 5570.769685775389,
+    "mediana": 7257.5,
+    "q1": 2843.5,
+    "q3": 12791.0,
+    "minimo": 1482,
+    "maximo": 21308
+   },
+   "ert_geracoes": 8181.266666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 949.6333333333333,
+    "desvio_padrao": 106.77319931496865,
+    "mediana": 935.5,
+    "q1": 893.25,
+    "q3": 1006.0,
+    "minimo": 681,
+    "maximo": 1166
+   },
+   "desempenho_relativo": 2.1341692462870854
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 12243,
+    "desvio_padrao": 8428.249566702489,
+    "mediana": 10480.5,
+    "q1": 5039.75,
+    "q3": 18846.25,
+    "minimo": 1312,
+    "maximo": 33453
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 12294,
+    "desvio_padrao": 8428.249566702489,
+    "mediana": 10531.5,
+    "q1": 5090.75,
+    "q3": 18897.25,
+    "minimo": 1363,
+    "maximo": 33504
+   },
+   "ert_geracoes": 12243.0,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 1119.6333333333334,
+    "desvio_padrao": 177.4220534698865,
+    "mediana": 1115.5,
+    "q1": 1004.75,
+    "q3": 1215.25,
+    "minimo": 736,
+    "maximo": 1665
+   },
+   "desempenho_relativo": 3.193715001217349
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 19679.8,
+    "desvio_padrao": 15410.40036267491,
+    "mediana": 14555.0,
+    "q1": 6653.25,
+    "q3": 29876.0,
+    "minimo": 1201,
+    "maximo": 64782
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 19730.8,
+    "desvio_padrao": 15410.40036267491,
+    "mediana": 14606.0,
+    "q1": 6704.25,
+    "q3": 29927.0,
+    "minimo": 1252,
+    "maximo": 64833
+   },
+   "ert_geracoes": 19679.8,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 970.5666666666667,
+    "desvio_padrao": 130.08848005752915,
+    "mediana": 946.5,
+    "q1": 874.5,
+    "q3": 1001.75,
+    "minimo": 738,
+    "maximo": 1278
+   },
+   "desempenho_relativo": 5.133682306702375
+  },
+  {
+   "n": 100,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 104,
+    "desvio_padrao": 0.0,
+    "mediana": 104.0,
+    "q1": 104.0,
+    "q3": 104.0,
+    "minimo": 104,
+    "maximo": 104
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 16648.466666666667,
+    "desvio_padrao": 12945.624500415077,
+    "mediana": 13547.5,
+    "q1": 6230.25,
+    "q3": 23755.25,
+    "minimo": 1850,
+    "maximo": 65191
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 16699.466666666667,
+    "desvio_padrao": 12945.624500415077,
+    "mediana": 13598.5,
+    "q1": 6281.25,
+    "q3": 23806.25,
+    "minimo": 1901,
+    "maximo": 65242
+   },
+   "ert_geracoes": 16648.466666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 918.4666666666667,
+    "desvio_padrao": 79.91449453498163,
+    "mediana": 926.5,
+    "q1": 867.5,
+    "q3": 952.75,
+    "minimo": 765,
+    "maximo": 1068
+   },
+   "desempenho_relativo": 4.342927202532086
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22387.533333333333,
+    "desvio_padrao": 8140.170928194929,
+    "mediana": 21315.5,
+    "q1": 15102.5,
+    "q3": 30169.5,
+    "minimo": 11287,
+    "maximo": 36050
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22455.533333333333,
+    "desvio_padrao": 8140.170928194929,
+    "mediana": 21383.5,
+    "q1": 15170.5,
+    "q3": 30237.5,
+    "minimo": 11355,
+    "maximo": 36118
+   },
+   "ert_geracoes": 22387.533333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6507.533333333334,
+    "desvio_padrao": 616.7992314797604,
+    "mediana": 6462.0,
+    "q1": 6053.75,
+    "q3": 6911.0,
+    "minimo": 5321,
+    "maximo": 7804
+   },
+   "desempenho_relativo": 1.2836324091257456
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 23738.966666666667,
+    "desvio_padrao": 9492.50490353722,
+    "mediana": 22661.5,
+    "q1": 15401.25,
+    "q3": 30584.0,
+    "minimo": 10765,
+    "maximo": 45126
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 23806.966666666667,
+    "desvio_padrao": 9492.50490353722,
+    "mediana": 22729.5,
+    "q1": 15469.25,
+    "q3": 30652.0,
+    "minimo": 10833,
+    "maximo": 45194
+   },
+   "ert_geracoes": 23738.966666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6371.166666666667,
+    "desvio_padrao": 432.69413289722127,
+    "mediana": 6340.0,
+    "q1": 6057.5,
+    "q3": 6740.0,
+    "minimo": 5584,
+    "maximo": 7284
+   },
+   "desempenho_relativo": 1.361119446201715
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22080.8,
+    "desvio_padrao": 8282.283711384323,
+    "mediana": 20459.5,
+    "q1": 16039.25,
+    "q3": 25646.5,
+    "minimo": 8517,
+    "maximo": 41235
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22148.8,
+    "desvio_padrao": 8282.283711384323,
+    "mediana": 20527.5,
+    "q1": 16107.25,
+    "q3": 25714.5,
+    "minimo": 8585,
+    "maximo": 41303
+   },
+   "ert_geracoes": 22080.8,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6257.466666666666,
+    "desvio_padrao": 542.0269578060723,
+    "mediana": 6206.5,
+    "q1": 5853.0,
+    "q3": 6693.5,
+    "minimo": 5296,
+    "maximo": 7307
+   },
+   "desempenho_relativo": 1.2660452617717493
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 18642.933333333334,
+    "desvio_padrao": 5039.602440076299,
+    "mediana": 19073.5,
+    "q1": 14016.25,
+    "q3": 21523.5,
+    "minimo": 9445,
+    "maximo": 28700
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 18710.933333333334,
+    "desvio_padrao": 5039.602440076299,
+    "mediana": 19141.5,
+    "q1": 14084.25,
+    "q3": 21591.5,
+    "minimo": 9513,
+    "maximo": 28768
+   },
+   "ert_geracoes": 18642.933333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6452.2,
+    "desvio_padrao": 577.2339154133689,
+    "mediana": 6404.0,
+    "q1": 5970.5,
+    "q3": 6726.5,
+    "minimo": 5126,
+    "maximo": 7913
+   },
+   "desempenho_relativo": 1.0689285448078545
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20698.8,
+    "desvio_padrao": 8022.384800647197,
+    "mediana": 16888.5,
+    "q1": 14287.5,
+    "q3": 25222.25,
+    "minimo": 11343,
+    "maximo": 39936
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20766.8,
+    "desvio_padrao": 8022.384800647197,
+    "mediana": 16956.5,
+    "q1": 14355.5,
+    "q3": 25290.25,
+    "minimo": 11411,
+    "maximo": 40004
+   },
+   "ert_geracoes": 20698.8,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6393.033333333334,
+    "desvio_padrao": 551.3916239738375,
+    "mediana": 6367.0,
+    "q1": 6063.75,
+    "q3": 6857.0,
+    "minimo": 4985,
+    "maximo": 7261
+   },
+   "desempenho_relativo": 1.186805625899473
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 17440.766666666666,
+    "desvio_padrao": 4498.552837672726,
+    "mediana": 17143.5,
+    "q1": 14042.0,
+    "q3": 21368.0,
+    "minimo": 10253,
+    "maximo": 28350
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 17508.766666666666,
+    "desvio_padrao": 4498.552837672726,
+    "mediana": 17211.5,
+    "q1": 14110.0,
+    "q3": 21436.0,
+    "minimo": 10321,
+    "maximo": 28418
+   },
+   "ert_geracoes": 17440.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6343.4,
+    "desvio_padrao": 424.89581684504003,
+    "mediana": 6320.5,
+    "q1": 6059.0,
+    "q3": 6684.5,
+    "minimo": 5507,
+    "maximo": 7064
+   },
+   "desempenho_relativo": 1.0
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 21172.4,
+    "desvio_padrao": 6993.747432158784,
+    "mediana": 19988.5,
+    "q1": 17053.5,
+    "q3": 22854.75,
+    "minimo": 8097,
+    "maximo": 46291
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 21240.4,
+    "desvio_padrao": 6993.747432158784,
+    "mediana": 20056.5,
+    "q1": 17121.5,
+    "q3": 22922.75,
+    "minimo": 8165,
+    "maximo": 46359
+   },
+   "ert_geracoes": 21172.4,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6343.066666666667,
+    "desvio_padrao": 434.91607857413004,
+    "mediana": 6345.5,
+    "q1": 5901.25,
+    "q3": 6607.5,
+    "minimo": 5724,
+    "maximo": 7497
+   },
+   "desempenho_relativo": 1.2139603954719116
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22011.1,
+    "desvio_padrao": 7686.630324679069,
+    "mediana": 19159.5,
+    "q1": 17129.25,
+    "q3": 27950.75,
+    "minimo": 10335,
+    "maximo": 42299
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22079.1,
+    "desvio_padrao": 7686.630324679069,
+    "mediana": 19227.5,
+    "q1": 17197.25,
+    "q3": 28018.75,
+    "minimo": 10403,
+    "maximo": 42367
+   },
+   "ert_geracoes": 22011.1,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6503.233333333334,
+    "desvio_padrao": 491.1620761596637,
+    "mediana": 6539.5,
+    "q1": 6144.25,
+    "q3": 6866.25,
+    "minimo": 5306,
+    "maximo": 7361
+   },
+   "desempenho_relativo": 1.262048877820738
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22029.733333333334,
+    "desvio_padrao": 7923.494761579742,
+    "mediana": 20039.5,
+    "q1": 14869.25,
+    "q3": 27619.75,
+    "minimo": 10176,
+    "maximo": 37636
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22097.733333333334,
+    "desvio_padrao": 7923.494761579742,
+    "mediana": 20107.5,
+    "q1": 14937.25,
+    "q3": 27687.75,
+    "minimo": 10244,
+    "maximo": 37704
+   },
+   "ert_geracoes": 22029.733333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6572.833333333333,
+    "desvio_padrao": 535.3451405777678,
+    "mediana": 6551.0,
+    "q1": 6271.0,
+    "q3": 6949.5,
+    "minimo": 5640,
+    "maximo": 7910
+   },
+   "desempenho_relativo": 1.2631172559310275
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 23349.133333333335,
+    "desvio_padrao": 7173.820286210867,
+    "mediana": 23578.5,
+    "q1": 19545.75,
+    "q3": 26292.5,
+    "minimo": 9273,
+    "maximo": 41956
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 23417.133333333335,
+    "desvio_padrao": 7173.820286210867,
+    "mediana": 23646.5,
+    "q1": 19613.75,
+    "q3": 26360.5,
+    "minimo": 9341,
+    "maximo": 42024
+   },
+   "ert_geracoes": 23349.133333333335,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6350.233333333334,
+    "desvio_padrao": 589.8136282690949,
+    "mediana": 6272.5,
+    "q1": 5902.25,
+    "q3": 6799.0,
+    "minimo": 5318,
+    "maximo": 7514
+   },
+   "desempenho_relativo": 1.3387676000481632
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 24246.766666666666,
+    "desvio_padrao": 13605.389382668289,
+    "mediana": 20007.5,
+    "q1": 16967.75,
+    "q3": 28088.25,
+    "minimo": 10282,
+    "maximo": 83513
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 24314.766666666666,
+    "desvio_padrao": 13605.389382668289,
+    "mediana": 20075.5,
+    "q1": 17035.75,
+    "q3": 28156.25,
+    "minimo": 10350,
+    "maximo": 83581
+   },
+   "ert_geracoes": 24246.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6374.833333333333,
+    "desvio_padrao": 444.38031888922796,
+    "mediana": 6385.5,
+    "q1": 6023.0,
+    "q3": 6652.75,
+    "minimo": 5478,
+    "maximo": 7316
+   },
+   "desempenho_relativo": 1.390235138745812
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 24475.166666666668,
+    "desvio_padrao": 7734.28076179672,
+    "mediana": 22116.0,
+    "q1": 19552.0,
+    "q3": 28319.5,
+    "minimo": 13321,
+    "maximo": 53593
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 24543.166666666668,
+    "desvio_padrao": 7734.28076179672,
+    "mediana": 22184.0,
+    "q1": 19620.0,
+    "q3": 28387.5,
+    "minimo": 13389,
+    "maximo": 53661
+   },
+   "ert_geracoes": 24475.166666666668,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6320.833333333333,
+    "desvio_padrao": 466.16728411763216,
+    "mediana": 6254.5,
+    "q1": 5975.0,
+    "q3": 6622.75,
+    "minimo": 5501,
+    "maximo": 7306
+   },
+   "desempenho_relativo": 1.403330893328466
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 34230.333333333336,
+    "desvio_padrao": 11650.303619939767,
+    "mediana": 30737.5,
+    "q1": 25151.25,
+    "q3": 44840.5,
+    "minimo": 18955,
+    "maximo": 60187
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 34298.333333333336,
+    "desvio_padrao": 11650.303619939767,
+    "mediana": 30805.5,
+    "q1": 25219.25,
+    "q3": 44908.5,
+    "minimo": 19023,
+    "maximo": 60255
+   },
+   "ert_geracoes": 34230.333333333336,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6342.1,
+    "desvio_padrao": 603.3093990934359,
+    "mediana": 6303.0,
+    "q1": 5867.5,
+    "q3": 6690.25,
+    "minimo": 5547,
+    "maximo": 8312
+   },
+   "desempenho_relativo": 1.9626621918378973
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 35601.933333333334,
+    "desvio_padrao": 13865.56766544585,
+    "mediana": 31462.5,
+    "q1": 23607.75,
+    "q3": 48909.75,
+    "minimo": 18412,
+    "maximo": 64714
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 35669.933333333334,
+    "desvio_padrao": 13865.56766544585,
+    "mediana": 31530.5,
+    "q1": 23675.75,
+    "q3": 48977.75,
+    "minimo": 18480,
+    "maximo": 64782
+   },
+   "ert_geracoes": 35601.933333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6407.966666666666,
+    "desvio_padrao": 555.7000234766542,
+    "mediana": 6384.0,
+    "q1": 6129.5,
+    "q3": 6674.0,
+    "minimo": 5291,
+    "maximo": 7741
+   },
+   "desempenho_relativo": 2.0413055236486164
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.2,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 37162,
+    "desvio_padrao": 14082.43844480508,
+    "mediana": 35390.0,
+    "q1": 26464.75,
+    "q3": 47023.25,
+    "minimo": 14536,
+    "maximo": 74541
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 37230,
+    "desvio_padrao": 14082.43844480508,
+    "mediana": 35458.0,
+    "q1": 26532.75,
+    "q3": 47091.25,
+    "minimo": 14604,
+    "maximo": 74609
+   },
+   "ert_geracoes": 37162.0,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6521.966666666666,
+    "desvio_padrao": 473.98759501687914,
+    "mediana": 6385.5,
+    "q1": 6173.75,
+    "q3": 6867.0,
+    "minimo": 5815,
+    "maximo": 7579
+   },
+   "desempenho_relativo": 2.1307549553440883
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 21620.833333333332,
+    "desvio_padrao": 6189.670990550659,
+    "mediana": 22319.0,
+    "q1": 16302.5,
+    "q3": 25463.0,
+    "minimo": 7502,
+    "maximo": 34359
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 21688.833333333332,
+    "desvio_padrao": 6189.670990550659,
+    "mediana": 22387.0,
+    "q1": 16370.5,
+    "q3": 25531.0,
+    "minimo": 7570,
+    "maximo": 34427
+   },
+   "ert_geracoes": 21620.833333333332,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6367.833333333333,
+    "desvio_padrao": 596.174822967416,
+    "mediana": 6282.5,
+    "q1": 5856.0,
+    "q3": 6744.75,
+    "minimo": 5461,
+    "maximo": 8154
+   },
+   "desempenho_relativo": 1.239672185664621
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 23230.766666666666,
+    "desvio_padrao": 9851.263068618482,
+    "mediana": 20923.5,
+    "q1": 15670.5,
+    "q3": 28227.0,
+    "minimo": 9786,
+    "maximo": 45574
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 23298.766666666666,
+    "desvio_padrao": 9851.263068618482,
+    "mediana": 20991.5,
+    "q1": 15738.5,
+    "q3": 28295.0,
+    "minimo": 9854,
+    "maximo": 45642
+   },
+   "ert_geracoes": 23230.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6429.466666666666,
+    "desvio_padrao": 329.62389574131026,
+    "mediana": 6516.5,
+    "q1": 6161.25,
+    "q3": 6671.25,
+    "minimo": 5680,
+    "maximo": 6956
+   },
+   "desempenho_relativo": 1.3319808188860198
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22086.1,
+    "desvio_padrao": 7748.816195905735,
+    "mediana": 21572.0,
+    "q1": 16785.5,
+    "q3": 26330.0,
+    "minimo": 10153,
+    "maximo": 37345
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22154.1,
+    "desvio_padrao": 7748.816195905735,
+    "mediana": 21640.0,
+    "q1": 16853.5,
+    "q3": 26398.0,
+    "minimo": 10221,
+    "maximo": 37413
+   },
+   "ert_geracoes": 22086.1,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6545.333333333333,
+    "desvio_padrao": 550.7509815498843,
+    "mediana": 6597.5,
+    "q1": 6202.5,
+    "q3": 6952.0,
+    "minimo": 5144,
+    "maximo": 7488
+   },
+   "desempenho_relativo": 1.2663491474954274
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20512.6,
+    "desvio_padrao": 6993.711641477502,
+    "mediana": 19870.0,
+    "q1": 15315.75,
+    "q3": 24993.5,
+    "minimo": 6559,
+    "maximo": 38574
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20580.6,
+    "desvio_padrao": 6993.711641477502,
+    "mediana": 19938.0,
+    "q1": 15383.75,
+    "q3": 25061.5,
+    "minimo": 6627,
+    "maximo": 38642
+   },
+   "ert_geracoes": 20512.6,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6340.833333333333,
+    "desvio_padrao": 561.7989015182625,
+    "mediana": 6454.5,
+    "q1": 5993.0,
+    "q3": 6825.25,
+    "minimo": 4756,
+    "maximo": 7038
+   },
+   "desempenho_relativo": 1.1761294897204442
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 21942.133333333335,
+    "desvio_padrao": 6756.626697282955,
+    "mediana": 21390.0,
+    "q1": 17414.5,
+    "q3": 27436.0,
+    "minimo": 9570,
+    "maximo": 39865
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22010.133333333335,
+    "desvio_padrao": 6756.626697282955,
+    "mediana": 21458.0,
+    "q1": 17482.5,
+    "q3": 27504.0,
+    "minimo": 9638,
+    "maximo": 39933
+   },
+   "ert_geracoes": 21942.133333333335,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6511.166666666667,
+    "desvio_padrao": 469.7862377671384,
+    "mediana": 6569.0,
+    "q1": 6163.75,
+    "q3": 6860.75,
+    "minimo": 5526,
+    "maximo": 7700
+   },
+   "desempenho_relativo": 1.2580945409509905
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 19903.733333333334,
+    "desvio_padrao": 8485.144446104872,
+    "mediana": 17447.5,
+    "q1": 13676.25,
+    "q3": 24397.5,
+    "minimo": 10832,
+    "maximo": 48586
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 19971.733333333334,
+    "desvio_padrao": 8485.144446104872,
+    "mediana": 17515.5,
+    "q1": 13744.25,
+    "q3": 24465.5,
+    "minimo": 10900,
+    "maximo": 48654
+   },
+   "ert_geracoes": 19903.733333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6311.2,
+    "desvio_padrao": 507.7558740046312,
+    "mediana": 6372.0,
+    "q1": 6085.25,
+    "q3": 6603.0,
+    "minimo": 4878,
+    "maximo": 7754
+   },
+   "desempenho_relativo": 1.1412189448858328
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 18087.633333333335,
+    "desvio_padrao": 5406.6560924751675,
+    "mediana": 17579.0,
+    "q1": 13819.25,
+    "q3": 20373.5,
+    "minimo": 8561,
+    "maximo": 30903
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 18155.633333333335,
+    "desvio_padrao": 5406.6560924751675,
+    "mediana": 17647.0,
+    "q1": 13887.25,
+    "q3": 20441.5,
+    "minimo": 8629,
+    "maximo": 30971
+   },
+   "ert_geracoes": 18087.633333333335,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6256.633333333333,
+    "desvio_padrao": 467.60390571901576,
+    "mediana": 6249.0,
+    "q1": 5822.0,
+    "q3": 6596.5,
+    "minimo": 5480,
+    "maximo": 7265
+   },
+   "desempenho_relativo": 1.0370893481364543
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20087.566666666666,
+    "desvio_padrao": 6060.918660784327,
+    "mediana": 17421.5,
+    "q1": 15821.0,
+    "q3": 24858.5,
+    "minimo": 11298,
+    "maximo": 33836
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20155.566666666666,
+    "desvio_padrao": 6060.918660784327,
+    "mediana": 17489.5,
+    "q1": 15889.0,
+    "q3": 24926.5,
+    "minimo": 11366,
+    "maximo": 33904
+   },
+   "ert_geracoes": 20087.566666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6430.966666666666,
+    "desvio_padrao": 419.05875510468104,
+    "mediana": 6454.0,
+    "q1": 6170.25,
+    "q3": 6805.75,
+    "minimo": 5336,
+    "maximo": 7015
+   },
+   "desempenho_relativo": 1.1517593836662379
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 21851.266666666666,
+    "desvio_padrao": 7942.548622205089,
+    "mediana": 21482.5,
+    "q1": 16206.25,
+    "q3": 23817.5,
+    "minimo": 9966,
+    "maximo": 46618
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 21919.266666666666,
+    "desvio_padrao": 7942.548622205089,
+    "mediana": 21550.5,
+    "q1": 16274.25,
+    "q3": 23885.5,
+    "minimo": 10034,
+    "maximo": 46686
+   },
+   "ert_geracoes": 21851.266666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6208.966666666666,
+    "desvio_padrao": 460.827477878453,
+    "mediana": 6193.5,
+    "q1": 5808.25,
+    "q3": 6490.5,
+    "minimo": 5500,
+    "maximo": 7309
+   },
+   "desempenho_relativo": 1.2528845253362333
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20467.666666666668,
+    "desvio_padrao": 6674.844920493934,
+    "mediana": 19912.0,
+    "q1": 15083.0,
+    "q3": 24234.25,
+    "minimo": 8811,
+    "maximo": 39299
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20535.666666666668,
+    "desvio_padrao": 6674.844920493934,
+    "mediana": 19980.0,
+    "q1": 15151.0,
+    "q3": 24302.25,
+    "minimo": 8879,
+    "maximo": 39367
+   },
+   "ert_geracoes": 20467.666666666668,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6325.566666666667,
+    "desvio_padrao": 606.0585315612353,
+    "mediana": 6170.0,
+    "q1": 5867.75,
+    "q3": 6884.75,
+    "minimo": 5361,
+    "maximo": 7669
+   },
+   "desempenho_relativo": 1.1735531503775638
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 24442.6,
+    "desvio_padrao": 9455.690622309276,
+    "mediana": 20973.5,
+    "q1": 18346.0,
+    "q3": 30784.5,
+    "minimo": 11283,
+    "maximo": 49823
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 24510.6,
+    "desvio_padrao": 9455.690622309276,
+    "mediana": 21041.5,
+    "q1": 18414.0,
+    "q3": 30852.5,
+    "minimo": 11351,
+    "maximo": 49891
+   },
+   "ert_geracoes": 24442.6,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6434.9,
+    "desvio_padrao": 453.32285442588,
+    "mediana": 6528.5,
+    "q1": 6082.75,
+    "q3": 6743.5,
+    "minimo": 5545,
+    "maximo": 7449
+   },
+   "desempenho_relativo": 1.4014636206741675
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 25772.2,
+    "desvio_padrao": 9542.337956850963,
+    "mediana": 24140.5,
+    "q1": 18553.5,
+    "q3": 29726.0,
+    "minimo": 10631,
+    "maximo": 48592
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 25840.2,
+    "desvio_padrao": 9542.337956850963,
+    "mediana": 24208.5,
+    "q1": 18621.5,
+    "q3": 29794.0,
+    "minimo": 10699,
+    "maximo": 48660
+   },
+   "ert_geracoes": 25772.2,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6598.433333333333,
+    "desvio_padrao": 560.9256317621937,
+    "mediana": 6575.0,
+    "q1": 6209.0,
+    "q3": 6887.25,
+    "minimo": 5638,
+    "maximo": 7853
+   },
+   "desempenho_relativo": 1.477698801467061
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 33074.666666666664,
+    "desvio_padrao": 12926.262319024394,
+    "mediana": 30032.5,
+    "q1": 24680.25,
+    "q3": 37438.0,
+    "minimo": 19150,
+    "maximo": 71969
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 33142.666666666664,
+    "desvio_padrao": 12926.262319024394,
+    "mediana": 30100.5,
+    "q1": 24748.25,
+    "q3": 37506.0,
+    "minimo": 19218,
+    "maximo": 72037
+   },
+   "ert_geracoes": 33074.666666666664,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6516.1,
+    "desvio_padrao": 454.6695162043715,
+    "mediana": 6530.5,
+    "q1": 6306.25,
+    "q3": 6824.75,
+    "minimo": 5532,
+    "maximo": 7761
+   },
+   "desempenho_relativo": 1.89639981422835
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 33391.833333333336,
+    "desvio_padrao": 12494.717913177754,
+    "mediana": 33054.0,
+    "q1": 24095.0,
+    "q3": 40289.5,
+    "minimo": 15145,
+    "maximo": 64032
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 33459.833333333336,
+    "desvio_padrao": 12494.717913177754,
+    "mediana": 33122.0,
+    "q1": 24163.0,
+    "q3": 40357.5,
+    "minimo": 15213,
+    "maximo": 64100
+   },
+   "ert_geracoes": 33391.833333333336,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6223.166666666667,
+    "desvio_padrao": 423.4364409686888,
+    "mediana": 6209.0,
+    "q1": 5909.25,
+    "q3": 6483.75,
+    "minimo": 5462,
+    "maximo": 7323
+   },
+   "desempenho_relativo": 1.91458517687487
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 1.5,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 35987.566666666666,
+    "desvio_padrao": 14630.773585231194,
+    "mediana": 34084.0,
+    "q1": 24606.0,
+    "q3": 43572.5,
+    "minimo": 12903,
+    "maximo": 77969
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 36055.566666666666,
+    "desvio_padrao": 14630.773585231194,
+    "mediana": 34152.0,
+    "q1": 24674.0,
+    "q3": 43640.5,
+    "minimo": 12971,
+    "maximo": 78037
+   },
+   "ert_geracoes": 35987.566666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6449.9,
+    "desvio_padrao": 515.1298697985011,
+    "mediana": 6344.0,
+    "q1": 6034.75,
+    "q3": 6975.25,
+    "minimo": 5663,
+    "maximo": 7445
+   },
+   "desempenho_relativo": 2.0634165547003858
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20846.933333333334,
+    "desvio_padrao": 12137.872613502303,
+    "mediana": 17091.0,
+    "q1": 13528.25,
+    "q3": 23430.75,
+    "minimo": 10061,
+    "maximo": 72912
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20914.933333333334,
+    "desvio_padrao": 12137.872613502303,
+    "mediana": 17159.0,
+    "q1": 13596.25,
+    "q3": 23498.75,
+    "minimo": 10129,
+    "maximo": 72980
+   },
+   "ert_geracoes": 20846.933333333334,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6330,
+    "desvio_padrao": 535.4667316366678,
+    "mediana": 6268.5,
+    "q1": 6056.5,
+    "q3": 6590.75,
+    "minimo": 4979,
+    "maximo": 7456
+   },
+   "desempenho_relativo": 1.1952991363147263
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20278.666666666668,
+    "desvio_padrao": 6698.05607586278,
+    "mediana": 19207.0,
+    "q1": 14778.75,
+    "q3": 24412.75,
+    "minimo": 11152,
+    "maximo": 34758
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20346.666666666668,
+    "desvio_padrao": 6698.05607586278,
+    "mediana": 19275.0,
+    "q1": 14846.75,
+    "q3": 24480.75,
+    "minimo": 11220,
+    "maximo": 34826
+   },
+   "ert_geracoes": 20278.666666666668,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6417.733333333334,
+    "desvio_padrao": 491.9278706122042,
+    "mediana": 6303.5,
+    "q1": 6054.75,
+    "q3": 6763.5,
+    "minimo": 5630,
+    "maximo": 7859
+   },
+   "desempenho_relativo": 1.1627164707973465
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 1.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22419.766666666666,
+    "desvio_padrao": 8381.12225504574,
+    "mediana": 20698.5,
+    "q1": 15756.0,
+    "q3": 29495.25,
+    "minimo": 11713,
+    "maximo": 39231
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22487.766666666666,
+    "desvio_padrao": 8381.12225504574,
+    "mediana": 20766.5,
+    "q1": 15824.0,
+    "q3": 29563.25,
+    "minimo": 11781,
+    "maximo": 39299
+   },
+   "ert_geracoes": 22419.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6454.5,
+    "desvio_padrao": 514.7745907776964,
+    "mediana": 6401.0,
+    "q1": 6041.5,
+    "q3": 6800.0,
+    "minimo": 5569,
+    "maximo": 7636
+   },
+   "desempenho_relativo": 1.2854805694703788
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 17800.466666666667,
+    "desvio_padrao": 4829.908899928569,
+    "mediana": 16766.0,
+    "q1": 14326.5,
+    "q3": 21100.75,
+    "minimo": 11229,
+    "maximo": 33613
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 17868.466666666667,
+    "desvio_padrao": 4829.908899928569,
+    "mediana": 16834.0,
+    "q1": 14394.5,
+    "q3": 21168.75,
+    "minimo": 11297,
+    "maximo": 33681
+   },
+   "ert_geracoes": 17800.466666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6403.633333333333,
+    "desvio_padrao": 572.6627751329647,
+    "mediana": 6208.5,
+    "q1": 5982.5,
+    "q3": 6796.75,
+    "minimo": 5656,
+    "maximo": 7623
+   },
+   "desempenho_relativo": 1.0206240933598103
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 19970.166666666668,
+    "desvio_padrao": 10391.420662501228,
+    "mediana": 17604.0,
+    "q1": 14992.5,
+    "q3": 21928.0,
+    "minimo": 9340,
+    "maximo": 63208
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20038.166666666668,
+    "desvio_padrao": 10391.420662501228,
+    "mediana": 17672.0,
+    "q1": 15060.5,
+    "q3": 21996.0,
+    "minimo": 9408,
+    "maximo": 63276
+   },
+   "ert_geracoes": 19970.166666666668,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6287.166666666667,
+    "desvio_padrao": 477.0223795323576,
+    "mediana": 6264.5,
+    "q1": 5883.0,
+    "q3": 6579.75,
+    "minimo": 5536,
+    "maximo": 7406
+   },
+   "desempenho_relativo": 1.1450280282021241
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 17721.266666666666,
+    "desvio_padrao": 4061.6557769676533,
+    "mediana": 16953.5,
+    "q1": 14389.5,
+    "q3": 20604.5,
+    "minimo": 12223,
+    "maximo": 29751
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 17789.266666666666,
+    "desvio_padrao": 4061.6557769676533,
+    "mediana": 17021.5,
+    "q1": 14457.5,
+    "q3": 20672.5,
+    "minimo": 12291,
+    "maximo": 29819
+   },
+   "ert_geracoes": 17721.266666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6389.6,
+    "desvio_padrao": 559.4780572566937,
+    "mediana": 6214.5,
+    "q1": 5992.0,
+    "q3": 6757.75,
+    "minimo": 5548,
+    "maximo": 7634
+   },
+   "desempenho_relativo": 1.0160830085833383
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 19109.766666666666,
+    "desvio_padrao": 7042.522420775559,
+    "mediana": 17314.0,
+    "q1": 14579.0,
+    "q3": 24176.25,
+    "minimo": 7420,
+    "maximo": 40818
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 19177.766666666666,
+    "desvio_padrao": 7042.522420775559,
+    "mediana": 17382.0,
+    "q1": 14647.0,
+    "q3": 24244.25,
+    "minimo": 7488,
+    "maximo": 40886
+   },
+   "ert_geracoes": 19109.766666666666,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6258.433333333333,
+    "desvio_padrao": 472.9422712699965,
+    "mediana": 6237.5,
+    "q1": 5878.75,
+    "q3": 6501.75,
+    "minimo": 5508,
+    "maximo": 7252
+   },
+   "desempenho_relativo": 1.0956953344940876
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 19338.533333333333,
+    "desvio_padrao": 4650.366679894314,
+    "mediana": 19143.0,
+    "q1": 15461.5,
+    "q3": 22783.5,
+    "minimo": 11483,
+    "maximo": 33751
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 19406.533333333333,
+    "desvio_padrao": 4650.366679894314,
+    "mediana": 19211.0,
+    "q1": 15529.5,
+    "q3": 22851.5,
+    "minimo": 11551,
+    "maximo": 33819
+   },
+   "ert_geracoes": 19338.533333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6580.766666666666,
+    "desvio_padrao": 536.4644592999186,
+    "mediana": 6552.0,
+    "q1": 6224.0,
+    "q3": 6814.25,
+    "minimo": 5486,
+    "maximo": 7830
+   },
+   "desempenho_relativo": 1.1088121126173736
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 2.5,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 20145.6,
+    "desvio_padrao": 5846.346814538295,
+    "mediana": 19588.0,
+    "q1": 15275.5,
+    "q3": 24802.0,
+    "minimo": 10893,
+    "maximo": 33039
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 20213.6,
+    "desvio_padrao": 5846.346814538295,
+    "mediana": 19656.0,
+    "q1": 15343.5,
+    "q3": 24870.0,
+    "minimo": 10961,
+    "maximo": 33107
+   },
+   "ert_geracoes": 20145.6,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6194.366666666667,
+    "desvio_padrao": 450.842160875609,
+    "mediana": 6253.5,
+    "q1": 5815.0,
+    "q3": 6390.75,
+    "minimo": 5418,
+    "maximo": 7215
+   },
+   "desempenho_relativo": 1.1550868367789642
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22499.033333333333,
+    "desvio_padrao": 7580.142035259804,
+    "mediana": 22950.5,
+    "q1": 15743.0,
+    "q3": 28650.0,
+    "minimo": 11753,
+    "maximo": 41224
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 22567.033333333333,
+    "desvio_padrao": 7580.142035259804,
+    "mediana": 23018.5,
+    "q1": 15811.0,
+    "q3": 28718.0,
+    "minimo": 11821,
+    "maximo": 41292
+   },
+   "ert_geracoes": 22499.033333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6586.266666666666,
+    "desvio_padrao": 432.16487381660204,
+    "mediana": 6562.5,
+    "q1": 6278.5,
+    "q3": 6843.5,
+    "minimo": 5723,
+    "maximo": 7713
+   },
+   "desempenho_relativo": 1.2900254767087838
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 22990.633333333335,
+    "desvio_padrao": 8686.977695470916,
+    "mediana": 21116.5,
+    "q1": 17163.0,
+    "q3": 27792.25,
+    "minimo": 11634,
+    "maximo": 46252
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 23058.633333333335,
+    "desvio_padrao": 8686.977695470916,
+    "mediana": 21184.5,
+    "q1": 17231.0,
+    "q3": 27860.25,
+    "minimo": 11702,
+    "maximo": 46320
+   },
+   "ert_geracoes": 22990.633333333335,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6528.866666666667,
+    "desvio_padrao": 511.4578712103163,
+    "mediana": 6542.5,
+    "q1": 6162.25,
+    "q3": 6890.25,
+    "minimo": 5307,
+    "maximo": 7645
+   },
+   "desempenho_relativo": 1.3182123110031478
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 3.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 21624.033333333333,
+    "desvio_padrao": 7015.176624135424,
+    "mediana": 21233.5,
+    "q1": 16678.0,
+    "q3": 25412.25,
+    "minimo": 10372,
+    "maximo": 44776
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 21692.033333333333,
+    "desvio_padrao": 7015.176624135424,
+    "mediana": 21301.5,
+    "q1": 16746.0,
+    "q3": 25480.25,
+    "minimo": 10440,
+    "maximo": 44844
+   },
+   "ert_geracoes": 21624.033333333333,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6521.9,
+    "desvio_padrao": 492.80214607123395,
+    "mediana": 6611.0,
+    "q1": 6191.5,
+    "q3": 6816.0,
+    "minimo": 5464,
+    "maximo": 7531
+   },
+   "desempenho_relativo": 1.2398556638374076
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 0.5,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 31752.333333333332,
+    "desvio_padrao": 15797.17762948405,
+    "mediana": 29314.0,
+    "q1": 21878.75,
+    "q3": 37216.5,
+    "minimo": 13672,
+    "maximo": 96465
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 31820.333333333332,
+    "desvio_padrao": 15797.17762948405,
+    "mediana": 29382.0,
+    "q1": 21946.75,
+    "q3": 37284.5,
+    "minimo": 13740,
+    "maximo": 96533
+   },
+   "ert_geracoes": 31752.333333333332,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6401.9,
+    "desvio_padrao": 588.4296078956903,
+    "mediana": 6276.0,
+    "q1": 5984.0,
+    "q3": 6816.75,
+    "minimo": 5401,
+    "maximo": 7650
+   },
+   "desempenho_relativo": 1.82058128178616
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 1.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 33385.3,
+    "desvio_padrao": 14462.346478546186,
+    "mediana": 30912.5,
+    "q1": 23515.25,
+    "q3": 41032.5,
+    "minimo": 15967,
+    "maximo": 84032
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 33453.3,
+    "desvio_padrao": 14462.346478546186,
+    "mediana": 30980.5,
+    "q1": 23583.25,
+    "q3": 41100.5,
+    "minimo": 16035,
+    "maximo": 84100
+   },
+   "ert_geracoes": 33385.3,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6361.5,
+    "desvio_padrao": 527.7482256295822,
+    "mediana": 6356.0,
+    "q1": 5978.25,
+    "q3": 6674.25,
+    "minimo": 5447,
+    "maximo": 7300
+   },
+   "desempenho_relativo": 1.9142105756054304
+  },
+  {
+   "n": 500,
+   "k": 4,
+   "fator": 2.0,
+   "chi_max": 4.0,
+   "paciencia_relativa": 2.0,
+   "execucoes": 30,
+   "sucessos": 30,
+   "taxa_sucesso": 1.0,
+   "melhor_aptidao": {
+    "n": 30,
+    "media": 504,
+    "desvio_padrao": 0.0,
+    "mediana": 504.0,
+    "q1": 504.0,
+    "q3": 504.0,
+    "minimo": 504,
+    "maximo": 504
+   },
+   "geracoes_ate_otimo": {
+    "n": 30,
+    "media": 32871.86666666667,
+    "desvio_padrao": 19872.910044499815,
+    "mediana": 29838.0,
+    "q1": 20463.75,
+    "q3": 39890.0,
+    "minimo": 10189,
+    "maximo": 114496
+   },
+   "avaliacoes_ate_otimo": {
+    "n": 30,
+    "media": 32939.86666666667,
+    "desvio_padrao": 19872.910044499815,
+    "mediana": 29906.0,
+    "q1": 20531.75,
+    "q3": 39958.0,
+    "minimo": 10257,
+    "maximo": 114564
+   },
+   "ert_geracoes": 32871.86666666667,
+   "geracao_chegada_plato": {
+    "n": 30,
+    "media": 6499.5,
+    "desvio_padrao": 480.1145517047163,
+    "mediana": 6529.5,
+    "q1": 6171.0,
+    "q3": 6806.5,
+    "minimo": 5322,
+    "maximo": 7505
+   },
+   "desempenho_relativo": 1.8847718850279902
+  }
+ ]
+}
